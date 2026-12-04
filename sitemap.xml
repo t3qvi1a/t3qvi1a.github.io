@@ -2,6 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://tequila.xin/2026/08/28/obsidian-zettlekasten%20%E6%9E%81%E7%AE%80%E5%AE%9E%E8%B7%B5/</loc>
+    
+    <lastmod>2026-12-04</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://tequila.xin/2026/08/28/Untitled%20Kanban/</loc>
+    
+    <lastmod>2026-08-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://tequila.xin/2025/12/03/Obsidian%20+%20Hexo%20%E5%AE%8C%E7%BE%8E%E7%BB%B4%E6%8A%A4%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</loc>
+    
+    <lastmod>2026-08-24</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://tequila.xin/2025/12/26/Git%20%E6%9E%81%E7%AE%80%E5%B7%A5%E4%BD%9C%E6%B5%81/</loc>
     
     <lastmod>2026-07-24</lastmod>
@@ -29,15 +56,6 @@
   </url>
   
   <url>
-    <loc>https://tequila.xin/2025/12/03/Obsidian%20+%20Hexo%20%E5%AE%8C%E7%BE%8E%E7%BB%B4%E6%8A%A4%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</loc>
-    
-    <lastmod>2025-12-06</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://tequila.xin/about/index.html</loc>
     
     <lastmod>2025-12-05</lastmod>
@@ -49,7 +67,7 @@
 
   <url>
     <loc>https://tequila.xin/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -57,28 +75,28 @@
   
   <url>
     <loc>https://tequila.xin/tags/Github/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://tequila.xin/tags/Obsidian/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://tequila.xin/tags/Hexo/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://tequila.xin/tags/Linux/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -87,7 +105,7 @@
   
   <url>
     <loc>https://tequila.xin/categories/%E6%B7%BB%E7%A0%96%E5%8A%A0%E7%93%A6/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
